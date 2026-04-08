@@ -1,0 +1,59 @@
+{
+    "Emmanuel": [
+        {
+            "id": "ba5eb7c1-f4cd-4416-b3ba-ebc7bbe06163",
+            "tarea": "leer",
+            "prioridad": "alta",
+            "estado": "completo",
+            "fecha_de_creacion": "Fecha: 2 - Hora: 0"
+        },
+        {
+            "id": "8096a612-449f-4bbb-aa3a-80678030a315",
+            "tarea": "entrenar",
+            "prioridad": "alta",
+            "estado": "completo",
+            "fecha_de_creacion": "Fecha: 2026-04-04 - Hora: 11:50"
+        }
+    ],
+    "Johana": [
+        {
+            "id": "5e27a14d-2575-4f6a-8bbe-cf6fc344e923",
+            "tarea": "escuchar musica",
+            "prioridad": "alta",
+            "estado": "pendiente",
+            "fecha_de_creacion": "Fecha: 2026-04-04 - Hora: 11:52"
+        }
+    ],
+    "Sebastian": [
+        {
+            "id": "273cea5b-8471-413d-858b-5788acefc469",
+            "tarea": "entrenar",
+            "prioridad": "alta",
+            "estado": "pendiente",
+            "fecha_de_creacion": "Fecha: 2026-04-07 - Hora: 19:35"
+        }
+    ],
+    "R": [
+        {
+            "id": "a7a5f329-6824-46b9-914e-dd5fa2cc5773",
+            "tarea": "pasear",
+            "prioridad": "media",
+            "estado": "pendiente",
+            "fecha_de_creacion": "Fecha: 2026-04-07 - Hora: 19:51"
+        },
+        {
+            "id": "9ce6b33d-ea1e-48f5-b8ce-09ef10f12afb",
+            "tarea": "caminar",
+            "prioridad": "alta",
+            "estado": "completa",
+            "fecha_de_creacion": "Fecha: 2026-04-07 - Hora: 19:52"
+        },
+        {
+            "id": "abbf6410-967d-45f5-82b5-721fe7c8dff4",
+            "tarea": "",
+            "prioridad": "",
+            "estado": "",
+            "fecha_de_creacion": "Fecha: 2026-04-07 - Hora: 19:54"
+        }
+    ]
+}
